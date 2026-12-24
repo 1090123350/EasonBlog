@@ -30,7 +30,7 @@ export default defineConfig({
       { text: "关于", link: "/about" },
     ],
     socialLinks: [
-      { icon: "github", link: "https://github.com/your-username" },
+      { icon: "github", link: "https://github.com/1090123350" },
     ],
     outline: { level: [2, 3], label: "目录" },
   },
