@@ -1,10 +1,10 @@
 import { defineConfig } from "vitepress";
-import { defineTeekConfig } from "vitepress-theme-teek/config";
+import { defineTeekConfig, createRewrites } from "vitepress-theme-teek/config";
 
 const teekConfig = defineTeekConfig({
   author: {
     name: "Eason",
-    link: "/@pages/about",
+    link: "/about",
   },
   blogger: {
     name: "Eason",
@@ -15,6 +15,7 @@ const teekConfig = defineTeekConfig({
 
 export default defineConfig({
   extends: teekConfig,
+  rewrites: createRewrites({ path: "docs" }),
   base: "/EasonBlog/",
   lang: "zh-CN",
   title: "📚Eason's Blog",
@@ -26,7 +27,7 @@ export default defineConfig({
       { text: "归档", link: "/archives" },
       { text: "分类", link: "/categories" },
       { text: "标签", link: "/tags" },
-      { text: "关于", link: "/@pages/about" },
+      { text: "关于", link: "/about" },
     ],
     socialLinks: [
       { icon: "github", link: "https://github.com/your-username" },
