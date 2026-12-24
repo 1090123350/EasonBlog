@@ -28,8 +28,8 @@ comment: false
 
 ### 联系
 
-- GitHub: [@your-username](https://github.com/your-username)
-- Email: <eason@example.com>
+- GitHub: [1090123350](https://github.com/1090123350)
+- Email: <jhong484@outlook.com>
 
 ### 关于本站
 
