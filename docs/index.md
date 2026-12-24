@@ -1,4 +1,5 @@
 ---
+layout: home
 tk:
   banner:
     enabled: true
