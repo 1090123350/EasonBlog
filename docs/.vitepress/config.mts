@@ -15,6 +15,7 @@ const teekConfig = defineTeekConfig({
 
 export default defineConfig({
   extends: teekConfig,
+  base: "/EasonBlog/",
   lang: "zh-CN",
   title: "📚Eason's Blog",
   description: "记录编程踩坑、后端开发、AI 落地实践与个人心得",
